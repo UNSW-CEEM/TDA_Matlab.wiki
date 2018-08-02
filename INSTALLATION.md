@@ -9,7 +9,8 @@ https://www.researchgate.net/project/Tariff-Design-and-Analysis-TDA-Tool
 Please download the TDA_win.zip or TDA_mac.zip and unzip it in a non-shared (e.g. not dropbox etc.) folder on your own computer and keep the whole contents of the folder as deleting the original files of the software may result in its failure. If the Matlab 2016b  is already installed, the TDA software will most likely run without any prerequisite. Otherwise you will need to install the Matlab Compiler Runtime version 9.1 to run the TDA application. MCR is a standalone set of shared libraries that enables the execution of compiled MATLAB applications or components on computers that do not have MATLAB installed. The latest version of MCR can be downloaded and installed for free from link below (size ~900mb):
 [http://au.mathworks.com/products/compiler/mcr/] (https://au.mathworks.com/products/compiler/matlab-runtime.html)
 If you have administrator rights on your computer:
--	Download, unzip and run the MCR_R2016b_win64_installer.exe (for windows) or MCR_R2016b_maci64_installer.dmg.zip (for Mac) and follow the interactive install (you may need to use comment “./install” and probably your computer username and password for macOS).
+
+Download, unzip and run the MCR_R2016b_win64_installer.exe (for windows) or MCR_R2016b_maci64_installer.dmg.zip (for Mac) and follow the interactive install (you may need to use comment “./install” and probably your computer username and password for macOS).
 To install the MATLAB Runtime as a user without administrator rights on Windows follow the steps below:
 1-	Use the MATLAB Runtime installer to install it on a Windows machine where you have administrator rights.
 2-	Copy the folder where the MATLAB Runtime was installed to the machine without administrator rights. You can compress the folder into a zip file and distribute to multiple users.
