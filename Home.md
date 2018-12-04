@@ -2,3 +2,13 @@ Tariff Design and Analysis (TDA) tool is developed by [Centre for Energy and Env
 
 In order to be up to date about the updates, news and also feedback from other stakeholders you can join the TDA's google discussion group:
 [https://groups.google.com/forum/#!forum/ceem-tda](https://groups.google.com/forum/#!forum/ceem-tda)
+
+Please check other pages of this wiki to get more information about the tool:
+
+1. [1. Introduction](https://github.com/UNSW-CEEM/TDA_Matlab/wiki/1.-Introduction)
+2. [Term of Use](https://github.com/UNSW-CEEM/TDA_Matlab/wiki/2.-Term-of-Use)
+3. [Installation](https://github.com/UNSW-CEEM/TDA_Matlab/wiki/3.-Installation)
+4. Database
+5. Getting Started!
+6. Feedback
+7. Development
