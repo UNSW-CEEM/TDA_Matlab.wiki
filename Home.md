@@ -5,10 +5,10 @@ In order to be up to date about the updates, news and also feedback from other s
 
 Please check other pages of this wiki to get more information about the tool:
 
-1. [1. Introduction](https://github.com/UNSW-CEEM/TDA_Matlab/wiki/1.-Introduction)
+1. [Introduction](https://github.com/UNSW-CEEM/TDA_Matlab/wiki/1.-Introduction)
 2. [Term of Use](https://github.com/UNSW-CEEM/TDA_Matlab/wiki/2.-Term-of-Use)
 3. [Installation](https://github.com/UNSW-CEEM/TDA_Matlab/wiki/3.-Installation)
-4. Database
-5. Getting Started!
-6. Feedback
-7. Development
+4. [Database](https://github.com/UNSW-CEEM/TDA_Matlab/wiki/4.-Database)
+5. [Getting Started!](https://github.com/UNSW-CEEM/TDA_Matlab/wiki/5.-Getting-Started!)
+6. [Feedback](https://github.com/UNSW-CEEM/TDA_Matlab/wiki/6.-Feedback)
+7. [Development](https://github.com/UNSW-CEEM/TDA_Matlab/wiki/7.-Development)
